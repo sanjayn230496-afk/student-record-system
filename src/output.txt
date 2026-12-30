@@ -1,0 +1,194 @@
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: a
+Generated Roll No: 101
+Enter student name: San
+Enter percentage (0-100): 91.50
+Record added successfully.
+Do you want to add more (y/n)? y
+Generated Roll No: 102
+Enter student name: Shas
+Enter percentage (0-100): 84.00
+Record added successfully.
+Do you want to add more (y/n)? y
+Generated Roll No: 103
+Enter student name: Sar
+Enter percentage (0-100): 88.00
+Record added successfully.
+Do you want to add more (y/n)? y
+Generated Roll No: 104
+Enter student name: Nav
+Enter percentage (0-100): 79.50
+Record added successfully.
+Do you want to add more (y/n)? n
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: s
+
+Roll No    Student Name              Percentage
+101        San                       91.50%
+102        Shas                      84.00%
+103        Sar                       88.00%
+104        Nav                       79.50%
+Total Records: 4
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: t
+
+SORT STUDENT RECORDS
+[N] Sort by Name
+[P] Sort by Percentage
+[B] Back
+Enter choice: n
+
+Roll No    Student Name              Percentage
+104        Nav                       79.50%
+101        San                       91.50%
+103        Sar                       88.00%
+102        Shas                      84.00%
+Total Records: 4
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: t
+
+SORT STUDENT RECORDS
+[N] Sort by Name
+[P] Sort by Percentage
+[B] Back
+Enter choice: p
+
+Roll No    Student Name              Percentage
+101        San                       91.50%
+103        Sar                       88.00%
+102        Shas                      84.00%
+104        Nav                       79.50%
+Total Records: 4
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: r
+
+Roll No    Student Name              Percentage
+104        Nav                       79.50%
+103        Sar                       88.00%
+102        Shas                      84.00%
+101        San                       91.50%
+Total Records: 4
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: m
+
+MODIFY STUDENT RECORD
+[R] Search by Roll Number
+[N] Search by Student Name
+[B] Back
+Enter choice: r
+Enter roll number: 102
+
+Roll No: 102 | Name: Shas | Percentage: 84.00%
+[N] Modify Name
+[P] Modify Percentage
+[B] Back
+Enter choice: p
+Enter new percentage (0-100): 95.00
+Save Changes? (Y/N): y
+Record modified successfully.
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: d
+
+DELETE STUDENT RECORD
+[R] Delete by Roll Number
+[N] Delete by Student Name
+[B] Back
+Enter choice: n
+Enter student name: Nav
+
+Roll No: 104 | Name: Nav | Percentage: 79.50%
+Delete this record? (Y/N): y
+Record deleted successfully.
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: v
+Records saved successfully.
+
+STUDENT RECORD MANAGEMENT SYSTEM
+[A] Add New Student Record
+[D] Delete Student Record
+[M] Modify Student Record
+[S] Show All Student Records
+[T] Sort Student Records
+[R] Reverse Student Records
+[V] Save Records
+[E] Exit Program
+Enter your choice: e
+
+EXIT CONFIRMATION
+[S] Save Changes and Exit
+[E] Exit Without Saving
+[C] Cancel
+Enter choice: s
+Records saved successfully.
+Thank you for using Student Record Management System.
